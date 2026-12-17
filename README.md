@@ -1,6 +1,6 @@
 # Toward Global Aquaculture Mapping: Progress and Challenges
 
-**Stanford University | ICME Xplore (CME 290) | Autumn 2026**
+**Stanford University | ICME Xplore (CME 290) | Fall 2026**
 
 Iris Li, Dakota Lin, Astoria Li  
 Research Mentors: Alex Wiebe, Sebastian Heilpern
