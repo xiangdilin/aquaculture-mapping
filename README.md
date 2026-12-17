@@ -52,21 +52,27 @@ The project focuses on three research questions:
 ## Workflow
 
 ```mermaid
-flowchart TD
-    A[Published Aquaculture Maps] --> B[Spatial Alignment & Label Fusion]
-    B --> C[Training Sample Generation]
-    D[Sentinel-1 & Sentinel-2] --> E[Feature Engineering]
-    F[AlphaEarth Foundations] --> G[Geospatial Embeddings]
-    E --> H[Feature Extraction at Sample Locations]
+graph TD
+    A["Published Aquaculture Maps"] --> B["Label Harmonization"]
+    B --> C["Training Sample Generation"]
+
+    D["Sentinel-1 and Sentinel-2"] --> E["Feature Engineering"]
+    F["AlphaEarth Foundations"] --> G["Geospatial Embeddings"]
+
+    C --> H["Training Dataset"]
+    E --> H
     G --> H
-    C --> H
-    H --> I[Spatial Train-Validation Split]
-    I --> J[Random Forest]
-    I --> K[LightGBM]
-    J --> L[Model Evaluation]
+
+    H --> I["Spatial Data Splitting"]
+
+    I --> J["Random Forest"]
+    I --> K["LightGBM"]
+
+    J --> L["Model Evaluation"]
     K --> L
-    M[Independent Manual Annotations] --> L
-    L --> N[Prediction Maps & Error Analysis]
+    M["Independent Manual Annotations"] --> L
+
+    L --> N["Prediction Maps and Error Analysis"]
 ```
 
 ## Data
