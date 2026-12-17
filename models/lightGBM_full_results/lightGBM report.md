@@ -1,4 +1,4 @@
-# Xplore: complete first-round classifier comparison
+First-round classifier comparison
 
 ## Objective
 
